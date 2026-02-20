@@ -1,0 +1,8 @@
+config.json
+accounts/**/token.pickle
+accounts/**/client_secrets.json
+accounts/**/upload_progress.json
+upload_log.txt
+__pycache__/
+*.pyc
+.DS_Store

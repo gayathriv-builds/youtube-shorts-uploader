@@ -1,0 +1,18 @@
+{
+  "max_uploads_per_day": 6,
+  "schedule_times_est": [[11, 0], [17, 0]],
+  "accounts": [
+    {
+      "id": "channel-1",
+      "name": "My First Channel",
+      "content_folder": "/absolute/path/to/your/videos/channel-1",
+      "tags": ["Shorts", "Tech", "Comedy"]
+    },
+    {
+      "id": "channel-2",
+      "name": "My Second Channel",
+      "content_folder": "/absolute/path/to/your/videos/channel-2",
+      "tags": ["Shorts", "Education"]
+    }
+  ]
+}
